@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CepteBütçe</string>
+    <string name="welcome_message">Hoşgeldiniz</string>
+    <string name="low_battery_warning">Pil seviyesi düşük! Güç tasarrufu modu aktif.</string>
+</resources>
